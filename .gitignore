@@ -1,0 +1,16 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+*.tfvars.json
+.terraform.lock.hcl
+crash.log
+
+# macOS
+.DS_Store
+
+# IDE/editor
+.idea/
+.vscode/
+
